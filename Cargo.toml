@@ -2,7 +2,7 @@
 name    = "webpentest"
 version = "0.1.0"
 edition = "2021"
-authors = ["eiey"]
+authors = ["oyup"]
 description = "web-application pentesting suite"
 
 [[bin]]
